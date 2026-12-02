@@ -49,6 +49,8 @@ last_updated: <YYYY-MM-DD>
 
 - [meta-skill](skills/meta-skill/SKILL.md) — 如何判断、创建和维护 skill 文件的元规范
 - [multi-agent-design](skills/multi-agent-design/SKILL.md) — multi-agent 架构设计：4 个失败模式与 Orchestrator 分工原则
+- [stills-to-film](skills/stills-to-film/SKILL.md) — 一个 coding agent 调度图像与音乐模型，代码渲染竖屏短片
+- [prompt-chain](skills/prompt-chain/SKILL.md) — 五步提示链（先问、倒推、失败故事、外部攻击、翻转测试）+ 五条写法规则 + 五个独立提示
 
 **design/** — 创意与品牌工作流
 
