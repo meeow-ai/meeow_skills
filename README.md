@@ -36,6 +36,7 @@ Skills about working with Claude itself.
 | [`skills/meta-skill`](skills/meta-skill/SKILL.md) | How to evaluate, create, and maintain skills in this library. |
 | [`skills/stills-to-film`](skills/stills-to-film/SKILL.md) | One coding agent orchestrates an image model + a music model; code animates the stills and renders a vertical short film. No orchestration framework, no video model. |
 | [`skills/prompt-chain`](skills/prompt-chain/SKILL.md) | Turn a goal into a checked plan with five prompts in sequence: ask first, plan backward, imagine the failure, attack it with a second model, decide on the unknown that flips the choice. Plus five writing rules and five standalone prompts. |
+| [`skills/preflight`](skills/preflight/SKILL.md) | A short checklist around any agent task: echo the intent before, list the choices made and explain the result back after. Scales to the stakes; "just do it" turns it off. |
 
 ---
 
