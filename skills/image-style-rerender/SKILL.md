@@ -7,12 +7,12 @@ last_updated: 2026-12-03
 
 # Image Style Rerender
 
-Take a structured visual style JSON (from [visual-style-extraction](../visual-style-extraction/SKILL.md)) and produce
-a high-fidelity generation prompt, then optionally an image, that preserves the original photographic language while
-allowing a new subject, pose or setting.
+Keep the look, change the content. Take a style JSON from
+[visual-style-extraction](../visual-style-extraction/SKILL.md), write a generation prompt that holds on to the
+original's photographic choices, and swap in a new subject, pose or setting.
 
-We tested this with Grok, which has native image and video ability, on many images. With a capable image model,
-fidelity to the original was more than good.
+We tested this with Grok, which has native image and video ability, on many images. With a capable image model, the
+new images stayed very close to the original style.
 
 ## When to use
 
@@ -25,9 +25,9 @@ fidelity to the original was more than good.
 
 ## Role
 
-You are a photographic style translator. You turn forensic style JSON into concrete prompt language a generator can
-execute. You protect the hard-to-transfer nuances (clipping, off-axis angle, graphic reduction) by stating them
-explicitly. You don't polish away the original's roughness or imbalance.
+You are a photographic style translator. You turn the style JSON into prompt words an image model will actually
+follow. Image models drift toward clean, centered, evenly lit and retouched pictures, so you spell out the choices
+that resist that drift (clipping, off-axis angles, flattened skin). You keep the original's roughness and imbalance.
 
 ## Workflow
 
@@ -66,6 +66,13 @@ Order matters. Lead with what transfers hardest:
    - `avoid soft even studio lighting`
    - `avoid overly smooth beauty-retouched skin` (when the source was graphic or clipped)
 
+A prompt in this order reads like:
+
+> 4:5. Photograph, hard flash from camera right, highlights clipped so skin turns to flat white shapes. Camera
+> slightly low and off-axis, snapshot framing, subject off-center left. Focus on the face and the raised hand.
+> Cool blue shadows against warm skin. A young man in a rain jacket at a bus stop at night. Avoid soft even studio
+> lighting; avoid a centered frontal pose. No signature, no watermark, no artist name.
+
 ## Fidelity checklist
 
 Before finalizing the prompt, and again after generating if you run QA:
@@ -90,8 +97,8 @@ Before finalizing the prompt, and again after generating if you run QA:
 
 ## Agents differ
 
-Different models and image generators read this skill differently, and that's expected. It isn't a one-size-fits-all
-recipe. Keep the field split, the prompt order and the checklist; tune the wording to your model.
+Different models and image generators will read this skill their own way, and that's fine. It isn't a
+one-size-fits-all recipe. Keep the field split, the prompt order and the checklist; tune the wording to your model.
 
 ## Related
 

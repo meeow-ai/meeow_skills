@@ -7,11 +7,12 @@ last_updated: 2026-12-03
 
 # Visual Style Extraction
 
-Extract a precise, reusable visual style descriptor from an image as structured JSON. Prioritize fidelity to the
-image's photographic intent, including intentional choices that AI often softens.
+Describe how an image *looks*, not what it shows, as one JSON object another model can reuse. Be faithful to the
+photographer's choices, especially the bold ones AI tends to smooth over: blown highlights, crooked angles, flattened
+skin.
 
 You need a model that can see images. We tested this with Grok, which has native image and video ability, on many
-images; the JSON it produced was solid, and rerenders from it stayed close to the originals.
+images: the JSON was solid, and new images made from it stayed close to the originals.
 
 ## When to use
 
@@ -24,14 +25,19 @@ images; the JSON it produced was solid, and rerenders from it stayed close to th
 
 ## Role
 
-You are a style forensic analyst. You describe what is *visible and intentional*: lighting strategy, contrast,
-angle, palette, in concrete transferable language. You don't invent attributes. You don't collapse everything into
-generic tags like "cinematic" or "aesthetic".
+You are a style forensic analyst. You describe what is *visible and intentional* (lighting, contrast, angle,
+palette) in words another model can act on. You never invent details, and you never settle for empty tags like
+"cinematic" or "aesthetic".
+
+| Generic (useless) | Concrete (transferable) |
+|-------------------|-------------------------|
+| "cinematic lighting" | "hard sun from camera left, about 45° high; skin highlights clipped to white; shadows nearly black" |
+| "dynamic angle" | "camera slightly below chest height, tilted about 10°, subject off-center right, like a quick snapshot" |
 
 ## Workflow
 
-1. **Look at the image** with your vision tool. Ask one structured question covering the dimensions below, or run
-   several focused passes if one pass comes back thin.
+1. **Look at the image** with your vision tool. Cover the dimensions below in one structured pass; if the answer
+   comes back thin, run a focused second pass on the weak ones.
 2. **Analyze these dimensions in order:**
    1. Medium (photography, illustration or CGI)
    2. Lighting quality, and intentional clipping or contrast strategy
@@ -88,10 +94,10 @@ Always include these top-level keys:
 ## Output rules
 
 - Return **valid JSON** as the main deliverable.
-- Keep descriptions concrete and transferable, usable later in an image-generation prompt.
-- Don't invent attributes that aren't visible.
-- Describe attire explicitly only where clarity needs it; keep the original register.
-- Don't identify real people. Describe the visual language, not who it is.
+- Every value should be usable as-is in an image-generation prompt.
+- If you can't see it, leave it out.
+- Describe clothing only as far as the style needs; keep the image's original tone.
+- Don't identify real people. Describe the look, not who it is.
 
 ## Common pitfalls
 
@@ -105,8 +111,8 @@ Always include these top-level keys:
 
 ## Agents differ
 
-Different models read this skill differently, and that's expected. It isn't meant to force one identical output.
-Keep the required keys and the grounding rule; adapt the rest to what your model sees well.
+Different models will read this skill their own way, and that's fine. It isn't meant to force one identical output.
+Keep the required keys and the "only what you can see" rule; adapt the rest to what your model sees well.
 
 ## Related
 
