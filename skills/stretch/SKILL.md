@@ -108,3 +108,5 @@ Then hand off to preflight with this block as the GOAL and DONE.
 
 After the work: [kill-date](../kill-date/SKILL.md) for anything you launch, [impossible-list](../impossible-list/SKILL.md)
 for anything that failed. Next in the loop: [preflight](../preflight/SKILL.md).
+
+Inspired by Addy Osmani's essay "The 10-100x more ambitious version of your goals" (December 2026). The method and wording here are ours, and so are any mistakes.

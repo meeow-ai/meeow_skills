@@ -107,3 +107,5 @@ If it died because the AI couldn't do part of it (not because nobody used it), a
 - Write the Learned lines in the user's words.
 
 The loop goes on: what you learned feeds the next [stretch](../stretch/SKILL.md).
+
+Inspired by Addy Osmani's essay "The 10-100x more ambitious version of your goals" (December 2026). The method and wording here are ours, and so are any mistakes.

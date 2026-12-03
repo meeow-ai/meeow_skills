@@ -104,3 +104,5 @@ line of why. An entry that passes stays in the file, marked solved, as a record 
 
 Fed by [kill-date](../kill-date/SKILL.md) when something was killed for lack of a capability. Rerun results
 feed the next [stretch](../stretch/SKILL.md).
+
+Inspired by Addy Osmani's essay "The 10-100x more ambitious version of your goals" (December 2026). The method and wording here are ours, and so are any mistakes.
