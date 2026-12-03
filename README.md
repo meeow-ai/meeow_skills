@@ -40,8 +40,12 @@ Skills about working with Claude itself.
 | [`skills/stretch`](skills/stretch/SKILL.md) | Before you start a goal: test a 10x bigger version, cut the timeline to a thirtieth, and sort each blocker into a real limit, an old habit or a missing check. Ends with a definition of done. |
 | [`skills/kill-date`](skills/kill-date/SKILL.md) | Before you launch anything new: one success number, one check date, default KILL. Code is cheap; promises aren't. |
 | [`skills/impossible-list`](skills/impossible-list/SKILL.md) | Keep a list of what AI failed at, sorted honestly (vague goal, missing check, or a real model limit), and rerun it when a new model arrives. |
+| [`skills/visual-style-extraction`](skills/visual-style-extraction/SKILL.md) | Turn an image's visual style into a reusable JSON descriptor: light, contrast, angle, palette, texture, mood, including the choices AI usually softens. |
+| [`skills/image-style-rerender`](skills/image-style-rerender/SKILL.md) | Turn that style JSON into a generation prompt and a new image: keep the look, change the subject or scene. |
 
 The five work as a loop: stretch → preflight → prompt-chain → (the work) → kill-date → impossible-list → back to stretch. Each one also works alone.
+
+visual-style-extraction → image-style-rerender form a pair: extract a look, then reuse it.
 
 ---
 

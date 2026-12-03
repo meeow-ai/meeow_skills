@@ -55,6 +55,8 @@ last_updated: <YYYY-MM-DD>
 - [stretch](skills/stretch/SKILL.md) — 目标放大实验：2x/10x/100x、时间除以 30、阻碍分 REAL/HABIT/CHECK，最后交给 preflight
 - [kill-date](skills/kill-date/SKILL.md) — 上线前定一个成功数字、一个检查日，默认 KILL；砍掉也算赢
 - [impossible-list](skills/impossible-list/SKILL.md) — 记录 AI 失败的任务，诚实分类（目标模糊/缺检查/模型极限），换模型时重跑
+- [visual-style-extraction](skills/visual-style-extraction/SKILL.md) — 把图片的视觉风格提取成可复用的 JSON（光线、对比、角度、色彩、质感、情绪）
+- [image-style-rerender](skills/image-style-rerender/SKILL.md) — 用风格 JSON 生成提示词和新图：保留风格，换主体或场景
 
 **design/** — 创意与品牌工作流
 
