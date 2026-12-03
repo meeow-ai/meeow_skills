@@ -2,7 +2,7 @@
 name: preflight
 description: A short checklist that a person and an agent run around a task. Before the work, the agent echoes back the goal so a misread ask gets caught early. After the work, it lists the choices it made for the person and checks they understood the result before acting on it. It scales to the stakes: light tasks skip it entirely, and "just do it" turns it off. Adapted from the PEACE interviewing model. Works on its own.
 trigger: handing an agent a task where a misunderstanding or an unexamined result would cost something, or when the user wants to stay in charge of work an agent does for them
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # preflight
@@ -164,3 +164,7 @@ on for every task:
 
 For big plans and decisions, [prompt-chain](../prompt-chain/SKILL.md) is the heavier tool; preflight
 doesn't need it.
+
+Part of a loop, each part optional: [stretch](../stretch/SKILL.md) before (it hands its goal and definition of
+done to preflight), [kill-date](../kill-date/SKILL.md) when the work launches, [impossible-list](../impossible-list/SKILL.md)
+when it fails.

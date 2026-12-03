@@ -2,7 +2,7 @@
 name: prompt-chain
 description: Turn a goal into a checked plan by running five short prompts in sequence. Ask first, plan backward, imagine the failure, get an outside attack from a second model, then decide on the unknown that would flip the choice. Each step passes a short handoff to the next, and the human checks it at two points. Also includes five standalone prompts and five writing rules. For people pasting prompts into any chat, and for agents running the steps themselves.
 trigger: planning a project or a big decision with an AI model, chaining prompts so each output feeds the next, or writing a prompt that should get a specific answer instead of an average one
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # prompt-chain
@@ -191,3 +191,6 @@ is working, and the mistake beginners make most. Mark any advice that depends on
 - Step 4 needs a second model. If only one is available, say so in the handoff (`RISKS: outside attack ran on the same model`),
   run it anyway, and tell the user the attack is weaker.
 - Keep the user's words in GOAL and FACTS exactly as given. Paraphrase drifts across five steps.
+
+Related, each optional: [stretch](../stretch/SKILL.md) to test a bigger goal before step 1,
+[kill-date](../kill-date/SKILL.md) for anything the plan launches.
