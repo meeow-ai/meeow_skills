@@ -52,6 +52,9 @@ last_updated: <YYYY-MM-DD>
 - [stills-to-film](skills/stills-to-film/SKILL.md) — 一个 coding agent 调度图像与音乐模型，代码渲染竖屏短片
 - [prompt-chain](skills/prompt-chain/SKILL.md) — 五步提示链（先问、倒推、失败故事、外部攻击、翻转测试）+ 五条写法规则 + 五个独立提示
 - [preflight](skills/preflight/SKILL.md) — 人与 agent 的任务前后检查清单（意图回显、薄弱点、决策清单、复述），按风险分级，PEACE 模型改编
+- [stretch](skills/stretch/SKILL.md) — 目标放大实验：2x/10x/100x、时间除以 30、阻碍分 REAL/HABIT/CHECK，最后交给 preflight
+- [kill-date](skills/kill-date/SKILL.md) — 上线前定一个成功数字、一个检查日，默认 KILL；砍掉也算赢
+- [impossible-list](skills/impossible-list/SKILL.md) — 记录 AI 失败的任务，诚实分类（目标模糊/缺检查/模型极限），换模型时重跑
 
 **design/** — 创意与品牌工作流
 

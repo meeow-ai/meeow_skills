@@ -1,0 +1,21 @@
+diff -ru a/skills/preflight/SKILL.md b/skills/preflight/SKILL.md
+--- a/skills/preflight/SKILL.md	2026-12-03 00:21:34.512107507 +0000
++++ b/skills/preflight/SKILL.md	2026-12-03 00:21:34.518697030 +0000
+@@ -164,3 +164,7 @@
+ 
+ For big plans and decisions, [prompt-chain](../prompt-chain/SKILL.md) is the heavier tool; preflight
+ doesn't need it.
++
++Part of a loop, each part optional: [stretch](../stretch/SKILL.md) before (it hands its goal and definition of
++done to preflight), [kill-date](../kill-date/SKILL.md) when the work launches, [impossible-list](../impossible-list/SKILL.md)
++when it fails.
+diff -ru a/skills/prompt-chain/SKILL.md b/skills/prompt-chain/SKILL.md
+--- a/skills/prompt-chain/SKILL.md	2026-12-03 00:21:34.516655256 +0000
++++ b/skills/prompt-chain/SKILL.md	2026-12-03 00:21:34.520697043 +0000
+@@ -191,3 +191,6 @@
+ - Step 4 needs a second model. If only one is available, say so in the handoff (`RISKS: outside attack ran on the same model`),
+   run it anyway, and tell the user the attack is weaker.
+ - Keep the user's words in GOAL and FACTS exactly as given. Paraphrase drifts across five steps.
++
++Related, each optional: [stretch](../stretch/SKILL.md) to test a bigger goal before step 1,
++[kill-date](../kill-date/SKILL.md) for anything the plan launches.
