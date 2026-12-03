@@ -93,6 +93,9 @@ Then hand off to preflight with this block as the GOAL and DONE.
 
 ## For agents
 
+- **When stretch, preflight and prompt-chain trigger on the same goal**, ask all their opening questions in one
+  message: the stretch level and blockers, the intent echo (GOAL, DONE, ASSUMED), and the chain's step 1 questions.
+  Skip any question another one already answers. One round of questions, then work.
 - Trigger on a stated goal, plan or estimate. For a small task ("fix this typo") or "just do it", skip stretch.
 - Write the 2x / 10x / 100x lines yourself (one each, for this user's goal), then ask the user to pick a level
   and name their blockers for the ÷30 date, all in one message. Add any blockers they missed.

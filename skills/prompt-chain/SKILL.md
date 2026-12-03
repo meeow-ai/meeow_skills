@@ -185,6 +185,9 @@ is working, and the mistake beginners make most. Mark any advice that depends on
 
 ## For agents running the chain
 
+- **When stretch, preflight and prompt-chain trigger on the same goal**, ask all their opening questions in one
+  message: the stretch level and blockers, the intent echo (GOAL, DONE, ASSUMED), and the chain's step 1 questions.
+  Skip any question another one already answers. One round of questions, then work.
 - One step = one model call. Pass the handoff block, not the history.
 - Save the handoff to a file after each step (`handoff.md`), so a person can read it and a crash doesn't lose it.
 - At each checkpoint, show the user the changed sections and wait. Don't continue without an answer.

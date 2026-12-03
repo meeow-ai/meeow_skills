@@ -154,6 +154,9 @@ on for every task:
 
 ## For agents
 
+- **When stretch, preflight and prompt-chain trigger on the same goal**, ask all their opening questions in one
+  message: the stretch level and blockers, the intent echo (GOAL, DONE, ASSUMED), and the chain's step 1 questions.
+  Skip any question another one already answers. One round of questions, then work.
 - Do step 0 silently. On light tasks, show nothing from this file.
 - Medium: echo (2) and wait, calibrate (3) in the same message, then work, then ledger (4).
 - Heavy: guess (1) and echo (2) together in one message, so the person answers once. Then calibrate (3),
