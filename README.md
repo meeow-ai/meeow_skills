@@ -42,9 +42,6 @@ Skills about working with Claude itself.
 | [`skills/impossible-list`](skills/impossible-list/SKILL.md) | Keep a list of what AI failed at, sorted honestly (vague goal, missing check, or a real model limit), and rerun it when a new model arrives. |
 | [`skills/visual-style-extraction`](skills/visual-style-extraction/SKILL.md) | Turn an image's visual style into a reusable JSON descriptor: light, contrast, angle, palette, texture, mood, including the choices AI usually softens. |
 | [`skills/image-style-rerender`](skills/image-style-rerender/SKILL.md) | Turn that style JSON into a generation prompt and a new image: keep the look, change the subject or scene. |
-| [`skills/self-evolving-lexicon`](skills/self-evolving-lexicon/SKILL.md) | After each creative job, extract reusable prompts, terms, and results into a dated lexicon — tested vs untested, with boundary maps of what works and what gets blocked. |
-| [`skills/x-telescope`](skills/x-telescope/SKILL.md) | Read a public X post, thread, or article someone links — safely and respectfully, no credentials or bulk scraping — and report coverage honestly. |
-| [`skills/reproduce-trending-video`](skills/reproduce-trending-video/SKILL.md) | Reproduce a trending clip's action and scene with your own character: identity lock, sample-still QC, ordered beat chain, regenerate cap, frame QC. |
 
 The five work as a loop: stretch → preflight → prompt-chain → (the work) → kill-date → impossible-list → back to stretch. Each one also works alone.
 
