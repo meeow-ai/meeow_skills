@@ -57,6 +57,9 @@ last_updated: <YYYY-MM-DD>
 - [impossible-list](skills/impossible-list/SKILL.md) — 记录 AI 失败的任务，诚实分类（目标模糊/缺检查/模型极限），换模型时重跑
 - [visual-style-extraction](skills/visual-style-extraction/SKILL.md) — 把图片的视觉风格提取成可复用的 JSON（光线、对比、角度、色彩、质感、情绪）
 - [image-style-rerender](skills/image-style-rerender/SKILL.md) — 用风格 JSON 生成提示词和新图：保留风格，换主体或场景
+- [self-evolving-lexicon](skills/self-evolving-lexicon/SKILL.md) — 每次创作后把可复用的 prompt、术语和结果沉淀成带日期的词库，区分 tested/untested，维护边界地图
+- [x-telescope](skills/x-telescope/SKILL.md) — 安全、尊重地读用户给的 X 公开帖子/串/文章，不用凭证、不批量抓取，诚实报告读到了什么
+- [reproduce-trending-video](skills/reproduce-trending-video/SKILL.md) — 用自己的角色复刻热门视频的动作与场景：身份锁定、先出样张 QC、节拍链、重生成上限、逐帧 QC
 
 **design/** — 创意与品牌工作流
 
